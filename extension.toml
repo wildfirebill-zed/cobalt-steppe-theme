@@ -1,0 +1,8 @@
+id = "cobalt-steppe-theme"
+name = "Cobalt Steppe Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A cobalt steppe theme for Zed."
+repository = "https://github.com/example/cobalt-steppe-theme"
+themes = ["./themes/cobalt-steppe.json"]
